@@ -17,4 +17,4 @@ What is covered
 
 * ***How to install the VerusPay Plugin in WooCommerce***, armed with a running WordPress Website, next step is to setup the VerusPay Plugin that gives the customer the option to choose VRSC, KMD, ARRR, ZCASH & more cryptocurrencies as payment options. 
 
-* ***How to test that you have successfully set everything up***, to confirm everything went well and that your shops up and running we'll guide you through all the checks and tests you need to do. 
+* ***[How to test everything is setup correctly](https://github.com/monkins1010/Verusguideassets/wiki/How-to-test-that-you-have-successfully-set-everything-up)***, to confirm everything went well and that your shops up and running we'll guide you through all the checks and tests you need to do. 
