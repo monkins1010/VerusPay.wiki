@@ -10,7 +10,7 @@ What is covered
 * ***[Prerequisites](https://github.com/monkins1010/Verusguideassets/wiki/Prerequisites)*** What youll need  
 
 
-* ***How to install WordPress on a server***, which gives you a website for people to visit.  With the this website you can create blog pages, news pages, idea pages, anything your creative mind desires, but most importantly your WordPress site allows you to run an online shop using a Plug-in called WooCommerce.
+* ***[How to install WordPress](https://github.com/monkins1010/Verusguideassets/wiki/WordPress-Install)***, which gives you a website for people to visit.  With the this website you can create blog pages, news pages, idea pages, anything your creative mind desires, but most importantly your WordPress site allows you to run an online shop using a Plug-in called WooCommerce.
 
 * ***How to install the VerusPay Plugin in WooCommerce***, armed with a running WordPress Website, next step is to setup the VerusPay Plugin that gives the customer the option to choose VRSC, KMD, ARRR, ZCASH & more cryptocurrencies as payment options. 
 
